@@ -1,0 +1,126 @@
+/* ============================================
+   Primitive — Spacing
+   ============================================ */
+:root {
+  --spacing-none: 0px;
+  --spacing-3xs: 2px;
+  --spacing-xxs: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 20px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 32px;
+  --spacing-3xl: 40px;
+}
+
+/* ============================================
+   Primitive — Radius
+   ============================================ */
+:root {
+  --radius-none: 0px;
+  --radius-xxs: 2px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+/* ============================================
+   Primitive — Typography
+   ============================================ */
+:root {
+  --font-family: "Pretendard", sans-serif;
+
+  --font-size-10: 10px;
+  --font-size-11: 11px;
+  --font-size-12: 12px;
+  --font-size-13: 13px;
+  --font-size-14: 14px;
+  --font-size-15: 15px;
+  --font-size-16: 16px;
+  --font-size-18: 18px;
+  --font-size-24: 24px;
+  --font-size-28: 28px;
+
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+
+  --line-height-14: 14px;
+  --line-height-16: 16px;
+  --line-height-18: 18px;
+  --line-height-20: 20px;
+  --line-height-28: 28px;
+  --line-height-32: 32px;
+}
+
+/* ============================================
+   Semantic — Type Scale
+   ============================================ */
+:root {
+  /* H1Headline: 28/32 Bold */
+  --type-h1-size: var(--font-size-28);
+  --type-h1-line-height: var(--line-height-32);
+  --type-h1-weight: var(--font-weight-bold);
+
+  /* H2Headline: 24/28 Bold */
+  --type-h2-size: var(--font-size-24);
+  --type-h2-line-height: var(--line-height-28);
+  --type-h2-weight: var(--font-weight-bold);
+
+  /* S1Subtitle: 18/20 Bold */
+  --type-s1-size: var(--font-size-18);
+  --type-s1-line-height: var(--line-height-20);
+  --type-s1-weight: var(--font-weight-bold);
+
+  /* S2Subtitle: 16/20 Bold */
+  --type-s2-size: var(--font-size-16);
+  --type-s2-line-height: var(--line-height-20);
+  --type-s2-weight: var(--font-weight-bold);
+
+  /* B1Body: 15/18 Bold */
+  --type-b1-size: var(--font-size-15);
+  --type-b1-line-height: var(--line-height-18);
+  --type-b1-weight: var(--font-weight-bold);
+
+  /* B2Body: 14/16 Regular */
+  --type-b2-size: var(--font-size-14);
+  --type-b2-line-height: var(--line-height-16);
+  --type-b2-weight: var(--font-weight-regular);
+
+  /* B3Body: 14/16 Bold */
+  --type-b3-size: var(--font-size-14);
+  --type-b3-line-height: var(--line-height-16);
+  --type-b3-weight: var(--font-weight-bold);
+
+  /* B4Body: 13/16 Bold */
+  --type-b4-size: var(--font-size-13);
+  --type-b4-line-height: var(--line-height-16);
+  --type-b4-weight: var(--font-weight-bold);
+
+  /* B5Body: 12/14 Regular */
+  --type-b5-size: var(--font-size-12);
+  --type-b5-line-height: var(--line-height-14);
+  --type-b5-weight: var(--font-weight-regular);
+
+  /* C1Caption: 11/16 Regular, letter-spacing -0.3 */
+  --type-c1-size: var(--font-size-11);
+  --type-c1-line-height: var(--line-height-16);
+  --type-c1-weight: var(--font-weight-regular);
+  --type-c1-letter-spacing: -0.3px;
+
+  /* C2Caption: 10/16 Regular, letter-spacing -0.3 */
+  --type-c2-size: var(--font-size-10);
+  --type-c2-line-height: var(--line-height-16);
+  --type-c2-weight: var(--font-weight-regular);
+  --type-c2-letter-spacing: -0.3px;
+}
+
+/* ============================================
+   Semantic — Shadow
+   ============================================ */
+:root {
+  --shadow-sm: 0px 0px var(--spacing-sm) 0px var(--color-black-10);
+  --shadow-lg: 0px var(--spacing-xs) var(--spacing-xl) 0px var(--color-black-10);
+}

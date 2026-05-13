@@ -1,0 +1,17 @@
+{
+  "_설명": "Figma Code Connect 매핑. Claude Code에서 get_code_connect_suggestions 실행 후 자동 생성됨.",
+  "mappings": {
+    "Footer": {
+      "figmaNode": "https://www.figma.com/design/yxmrxOO9ehhDzEOKkOVUcp/?node-id=17-289",
+      "codeComponent": "src/components/ui/Footer/Footer.tsx"
+    },
+    "RecommendItem": {
+      "figmaNode": "https://www.figma.com/design/yxmrxOO9ehhDzEOKkOVUcp/?node-id=8-113",
+      "codeComponent": "src/components/ui/RecommendItem/RecommendItem.tsx"
+    },
+    "CardItem": {
+      "figmaNode": "https://www.figma.com/design/yxmrxOO9ehhDzEOKkOVUcp/?node-id=9-597",
+      "codeComponent": "src/components/ui/CardItem/CardItem.tsx"
+    }
+  }
+}

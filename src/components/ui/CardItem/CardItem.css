@@ -1,0 +1,120 @@
+.card-item {
+  display: flex;
+  align-items: stretch;
+  background-color: var(--color-background-white);
+  border: 0;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+  transition: box-shadow 150ms ease-out;
+}
+
+.card-item:where(button) {
+  cursor: pointer;
+}
+
+.card-item--vertical {
+  flex-direction: column;
+  width: 300px;
+}
+
+.card-item--horizontal {
+  flex-direction: row;
+  width: 600px;
+  height: 200px;
+}
+
+.card-item__image-zone {
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+  width: 300px;
+  height: 200px;
+}
+
+.card-item__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+  transition: transform 200ms ease-out;
+}
+
+.card-item:hover,
+.card-item--hover {
+  box-shadow: var(--shadow-sm);
+}
+
+.card-item:hover .card-item__image,
+.card-item--hover .card-item__image {
+  transform: scale(1.1);
+}
+
+.card-item:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+.card-item__info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: var(--spacing-lg);
+  padding: var(--spacing-lg);
+  flex: 1 0 0;
+  min-width: 0;
+}
+
+.card-item--horizontal .card-item__info {
+  width: 300px;
+  height: 100%;
+}
+
+.card-item__title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-xs);
+  width: 100%;
+}
+
+.card-item__name {
+  display: block;
+  width: 100%;
+  font-family: var(--font-family);
+  font-size: var(--type-s2-size);
+  line-height: var(--type-s2-line-height);
+  font-weight: var(--type-s2-weight);
+  color: var(--color-text-primary);
+}
+
+.card-item__category {
+  display: block;
+  width: 100%;
+  font-family: var(--font-family);
+  font-size: var(--type-b5-size);
+  line-height: var(--type-b5-line-height);
+  font-weight: var(--type-b5-weight);
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+}
+
+.card-item__deco {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.card-item__devices {
+  display: flex;
+  flex: 1 0 0;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--spacing-sm);
+  min-width: 0;
+}
