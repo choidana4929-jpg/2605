@@ -30,7 +30,7 @@ type Story = StoryObj<typeof meta>;
 
 export const Image1: Story = {
   args: {
-    src: "https://picsum.photos/seed/kart/153/192",
+    src: "/images/showcase/recommend-01.png",
     alt: "Image 1",
   },
   play: async ({ canvasElement }) => {
@@ -39,21 +39,21 @@ export const Image1: Story = {
     await expect(img).toBeInTheDocument();
     await expect(img).toHaveAttribute(
       "src",
-      "https://picsum.photos/seed/kart/153/192",
+      "/images/showcase/recommend-01.png",
     );
   },
 };
 
 export const Image2: Story = {
   args: {
-    src: "https://picsum.photos/seed/fc/153/192",
+    src: "/images/showcase/recommend-02.png",
     alt: "Image 2",
   },
 };
 
 export const CustomSize: Story = {
   args: {
-    src: "https://picsum.photos/seed/custom/300/300",
+    src: "/images/showcase/card-01.png",
     alt: "Custom size thumbnail",
     width: 240,
     height: 240,

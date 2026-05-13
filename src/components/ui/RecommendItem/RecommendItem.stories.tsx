@@ -2,8 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react";
 import { expect, userEvent, within } from "@storybook/test";
 import { RecommendItem } from "./RecommendItem";
 
-const sampleImage =
-  "https://www.figma.com/api/mcp/asset/6d3dbade-6ad0-42fb-a054-7a2aa0e576f0";
+const sampleImage = "/images/showcase/recommend-01.png";
 
 const meta = {
   title: "UI/RecommendItem",
