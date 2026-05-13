@@ -25,6 +25,8 @@ export const Default: Story = {
     await expect(canvas.getByText("추천게임")).toBeInTheDocument();
     await expect(canvas.getByText("전체 게임")).toBeInTheDocument();
     await expect(canvas.getByText("NEXON ID 로그인")).toBeInTheDocument();
-    await expect(canvas.getByPlaceholderText("게임명 검색")).toBeInTheDocument();
+    await expect(
+      canvas.getByPlaceholderText("게임명 검색"),
+    ).toBeInTheDocument();
   },
 };

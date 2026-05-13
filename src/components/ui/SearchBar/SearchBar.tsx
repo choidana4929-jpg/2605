@@ -1,8 +1,10 @@
 import { InputHTMLAttributes } from "react";
 import { Icon } from "../Icon";
 
-export interface SearchBarProps
-  extends Omit<InputHTMLAttributes<HTMLInputElement>, "size"> {
+export interface SearchBarProps extends Omit<
+  InputHTMLAttributes<HTMLInputElement>,
+  "size"
+> {
   /** 입력창 너비 (px). 기본 300 */
   width?: number;
   /** 입력창 placeholder. 기본 "게임명 검색" */

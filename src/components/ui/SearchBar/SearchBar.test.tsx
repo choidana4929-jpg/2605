@@ -15,7 +15,9 @@ describe("SearchBar", () => {
 
   it("calls onSearch with current value when icon clicked", () => {
     const handleSearch = vi.fn();
-    render(<SearchBar value="hello" onChange={() => {}} onSearch={handleSearch} />);
+    render(
+      <SearchBar value="hello" onChange={() => {}} onSearch={handleSearch} />,
+    );
     fireEvent.click(screen.getByLabelText("검색"));
     expect(handleSearch).toHaveBeenCalledWith("hello");
   });

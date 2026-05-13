@@ -3,8 +3,7 @@ import { expect, userEvent, within } from "@storybook/test";
 import { CardItem } from "./CardItem";
 import type { CardItemPlatform } from "./CardItem";
 
-const sampleImage =
-  "https://www.figma.com/api/mcp/asset/ec5a26cb-ea0d-4e18-996b-9705035f6cdb";
+const sampleImage = "/images/showcase/card-01.png";
 
 const meta = {
   title: "UI/CardItem",

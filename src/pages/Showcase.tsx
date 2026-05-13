@@ -175,8 +175,8 @@ const showcaseStyles = `
   .showcase__main {
     max-width: 1280px;
     margin: 0 auto;
-    padding-top: var(--spacing-3xl);
-    padding-bottom: var(--spacing-3xl);
+    padding-top: calc(var(--spacing-3xl) * 2);
+    padding-bottom: calc(var(--spacing-3xl) * 2);
     display: flex;
     flex-direction: column;
     gap: 60px;
